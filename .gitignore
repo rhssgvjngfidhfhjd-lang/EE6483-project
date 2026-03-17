@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints
+checkpoints/
+results/
+*.pth
+*.pt
+*.csv
+.env
+
+
+# Dataset images
+datasets/**/*.jpg
+datasets/**/*.jpeg
+datasets/**/*.png
+datasets/**/*.bmp
+
+# Virtual environment
+Simple_project/
+
+# macOS
+.DS_Store
